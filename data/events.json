@@ -1664,11 +1664,10 @@
   "start": "2026-12-02T13:15",
   "end": "2026-12-02T14:45",
   "teachers": [
-   "Lange",
-   "Ludwig"
+   "Lange"
   ],
   "room": "2.3.22",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "notes": "",
   "all_day": false
  },
@@ -1925,7 +1924,7 @@
   ],
   "room": "4.3.14",
   "status": "REGULAR",
-  "notes": "",
+  "notes": "Abgabe der Referate nach Vorgaben und Sicherung in der Bayerncloud",
   "all_day": false
  },
  {
@@ -2057,7 +2056,7 @@
   ],
   "room": "2.0.22",
   "status": "REGULAR",
-  "notes": "",
+  "notes": "Test: Kooperations- und Konzentrationsformen, Wirtschaftskreislauf, Güterarten",
   "all_day": false
  },
  {

@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-11-29)
+# Stundenplan (generated 2026-11-30)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -203,7 +203,7 @@
 - 2026-12-02 Wed 09:00-09:45 IT-Technik 1 [2.0.22] Seitz
 - 2026-12-02 Wed 10:15-11:00 IT-Technik 1 [2.0.22] Seitz
 - 2026-12-02 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau
-- 2026-12-02 Wed 13:15-14:45 IT-Systeme [2.3.22] Lange, Ludwig
+- 2026-12-02 Wed 13:15-14:45 IT-Systeme [2.3.22] Lange _(changed)_
 - 2026-12-03 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Klose
 - 2026-12-03 Thu 09:00-09:45 Sport [Halle2] Vetter
 - 2026-12-03 Thu 10:15-11:00 Sport [Halle2] Vetter
@@ -224,7 +224,7 @@
 - 2026-12-07 Mon 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Moestl, Pomper
 - 2026-12-07 Mon 12:30-13:15 Englisch [2.0.22] Pfeiffer
 - 2026-12-07 Mon 13:15-14:00 IT-Technik 2 [2.0.22] Junker
-- 2026-12-07 Mon 14:00-15:45 Ethik [4.3.14] Schmid
+- 2026-12-07 Mon 14:00-15:45 Ethik [4.3.14] Schmid — Abgabe der Referate nach Vorgaben und Sicherung in der Bayerncloud
 - 2026-12-08 Tue 07:30-08:15 Deutsch [2.0.22] Neugebauer
 - 2026-12-08 Tue 08:15-09:45 IT-Technik 1 [2.0.22] Seitz, Skrobek
 - 2026-12-08 Tue 10:15-12:30 IT-Systeme [2.3.22] Lange, Ludwig, Schilberth
@@ -233,7 +233,7 @@
 - 2026-12-09 Wed 07:30-09:00 Deutsch [2.0.22] Neugebauer
 - 2026-12-09 Wed 09:00-09:45 IT-Technik 1 [2.0.22] Seitz
 - 2026-12-09 Wed 10:15-11:00 IT-Technik 1 [2.0.22] Seitz
-- 2026-12-09 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau
+- 2026-12-09 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau — Test: Kooperations- und Konzentrationsformen, Wirtschaftskreislauf, Güterarten
 - 2026-12-09 Wed 13:15-14:45 IT-Systeme [2.3.22] Lange, Ludwig
 - 2026-12-10 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Klose
 - 2026-12-10 Thu 09:00-09:45 Sport [Halle2] Vetter
