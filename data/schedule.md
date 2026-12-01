@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-11-30)
+# Stundenplan (generated 2026-12-01)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -197,7 +197,8 @@
 - 2026-12-01 Tue 07:30-08:15 Deutsch [2.0.22] Neugebauer
 - 2026-12-01 Tue 08:15-09:45 IT-Technik 1 [2.0.22] Seitz, Skrobek — Test: zu Inhalten aus Mebis Hardwarekurs
 - 2026-12-01 Tue 10:15-12:30 IT-Systeme [2.3.22] Ludwig, Schilberth _(changed)_
-- 2026-12-01 Tue 13:15-14:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Pomper _(changed)_
+- 2026-12-01 Tue 13:15-14:00 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Pomper _(changed)_
+- 2026-12-01 Tue 14:00-14:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig _(changed)_
 - 2026-12-01 Tue 15:00-15:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Pomper
 - 2026-12-02 Wed 07:30-09:00 Deutsch [2.0.22] Neugebauer
 - 2026-12-02 Wed 09:00-09:45 IT-Technik 1 [2.0.22] Seitz
