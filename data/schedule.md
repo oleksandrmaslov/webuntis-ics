@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-12-01)
+# Stundenplan (generated 2026-12-02)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -209,7 +209,7 @@
 - 2026-12-03 Thu 09:00-09:45 Sport [Halle2] Vetter
 - 2026-12-03 Thu 10:15-11:00 Sport [Halle2] Vetter
 - 2026-12-03 Thu 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig _(changed)_
-- 2026-12-03 Thu 11:45-12:30 Ethik [4.3.14] Schmid — Angabe Refeeate onepage  nach Liste Sicherung in der Bayerncloud
+- 2026-12-03 Thu 11:45-12:30 Ethik [4.3.14] Schmid — Abgabe Refeeate onepage  nach Liste Sicherung in der Bayerncloud
 - 2026-12-03 Thu 12:30-14:00 IT-Systeme [2.3.22] Schilberth — Test Lernsituation 1+2
 - 2026-12-04 Fri 07:30-08:15 IT-Technik 2 [2.0.22] Müller, Winner _(changed)_
 - 2026-12-04 Fri 08:15-09:00 IT-Technik 2 [2.0.22] Junker, Müller, Winner
@@ -245,7 +245,9 @@
 - 2026-12-11 Fri 07:30-09:00 IT-Technik 2 [2.0.22] Junker, Müller, Winner
 - 2026-12-11 Fri 09:00-09:45 Englisch [2.0.22] Pfeiffer
 - 2026-12-11 Fri 10:15-11:00 Englisch [2.0.22] Pfeiffer
-- 2026-12-11 Fri 11:00-12:30 Politik und Gesellschaft [2.0.22] Klose — voraussichtlich: Test zu Betriebsrat und JAV - Änderungen noch möglich
+- 2026-12-11 Fri 11:00-12:30 Politik und Gesellschaft [2.0.22] Klose — Test: 
+
+Inhalt: Skript 2 - Arbeitsvertrag und Kündigung
 - 2026-12-11 Fri 12:30-13:15 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau
 
 ## Week of 2026-12-14 (KW 51)
