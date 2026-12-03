@@ -2,10 +2,9 @@
 """
 WebUntis -> ICS / JSON / Markdown sync (student timetable, whole school year).
 
-Re-runnable: every event gets a stable UID, so re-importing the .ics into Apple
-Calendar UPDATES existing events (moved / cancelled / changed lessons) instead
-of duplicating them. Every run also writes a dated snapshot you can reference
-from GitHub issues.
+The published feed keeps a stable UID for updates to a WebUntis period.
+Timetable changes also produce a dated snapshot you can reference from GitHub
+issues.
 
 Credentials are read from the environment only (never hard-code them):
     WEBUNTIS_USER, WEBUNTIS_PASSWORD
@@ -27,10 +26,24 @@ WebUntis web app itself uses. The username/password login step below follows the
 standard WebUntis form login; if your school uses SSO, log in once in the browser
 and pass the session cookie instead via WEBUNTIS_COOKIE="JSESSIONID=...; schoolname=...".
 """
-import argparse, datetime as dt, hashlib, json, os, sys, urllib.parse, urllib.request
+import argparse, datetime as dt, hashlib, json, os, re, sys, urllib.parse, urllib.request
+from collections import Counter
 from http.cookiejar import CookieJar
 
 SKIP_EVENT_NAMES = {"Pause", "Vor Unterrichtsbeginn", "Nach Unterrichtsende"}
+SCHOOL_PERIOD_TYPES = {"NORMAL_TEACHING_PERIOD", "ADDITIONAL_PERIOD", "EVENT", "EXAM"}
+EXAM_LABELS = (
+    ("Klassenarbeit", r"klassenarbeit(?:en)?"),
+    ("Schulaufgabe", r"schulaufgaben?"),
+    ("Prüfung", r"prüfung(?:en)?|klausur(?:en)?"),
+    ("Test", r"(?:kurz|vokabel|probe|leistungs)?tests?"),
+)
+ACTION_LABELS = EXAM_LABELS + (
+    ("Abgabe", r"abgaben?|abzugeben|abgabefrist(?:en)?"),
+    ("Hausaufgabe", r"hausaufgaben?"),
+    ("Präsentation", r"präsentation(?:en)?|referat(?:e)?"),
+    ("Vorbereitung", r"mitbringen|vorbereiten|installieren"),
+)
 TZ = "Europe/Berlin"
 
 VTIMEZONE = """BEGIN:VTIMEZONE
@@ -99,13 +112,61 @@ class Client:
 
 
 # ------------------------------------------------------------------ parsing
-def names(pos):
-    out = []
-    for x in pos or []:
-        c = x.get("current") or x.get("removed")
-        if c:
-            out.append((c.get("shortName") or "", c.get("longName") or c.get("shortName") or ""))
-    return out
+def position_items(positions, *, previous=False):
+    for position in positions or []:
+        current = position.get("current")
+        if previous:
+            item = position.get("removed")
+            if not item and current and current.get("status") != "ADDED":
+                item = current
+        else:
+            item = current
+        if item:
+            yield item
+
+
+def display_names(items, field):
+    return list(dict.fromkeys(
+        name for item in items if (name := item.get(field) or item.get("shortName"))
+    ))
+
+
+def period_notes(entry):
+    texts = [entry.get(field) for field in ("notesAll", "substitutionText", "lessonText", "lessonInfo")]
+    texts.extend(item.get("text") for item in entry.get("texts") or [])
+    return "\n".join(dict.fromkeys(text.strip() for text in texts if text and text.strip()))
+
+
+def note_label(notes, kind):
+    labels = EXAM_LABELS if kind == "EXAM" else ACTION_LABELS
+    for label, pattern in labels:
+        if re.search(rf"\b(?:{pattern})\b", notes, re.IGNORECASE):
+            return label
+    if kind == "EXAM":
+        return "Prüfung"
+    return "Notiz" if notes else ""
+
+
+def period_change_details(entry, status):
+    moved = entry.get("moved")
+    if moved and moved.get("start"):
+        start = dt.datetime.fromisoformat(moved["start"])
+        direction = "auf" if status == "CANCELLED" else "von"
+        details = {"Verlegt": f"Verlegt {direction} {start:%d.%m.%Y um %H:%M}"}
+    else:
+        details = {}
+    if status != "CANCELLED":
+        for label, position, field in (
+            ("Vertretung", "position1", "longName"),
+            ("Fachwechsel", "position2", "longName"),
+            ("Raumwechsel", "position3", "shortName"),
+        ):
+            items = entry.get(position)
+            before = display_names(position_items(items, previous=True), field)
+            after = display_names(position_items(items), field)
+            if set(before) != set(after):
+                details[label] = f"{label}: {', '.join(before) or '—'} → {', '.join(after) or '—'}"
+    return details
 
 
 def parse_week(week_json):
@@ -118,18 +179,23 @@ def parse_week(week_json):
                                    title="Schulfrei / Ferien", date=day["date"],
                                    status="REGULAR", all_day=True))
         for e in day.get("gridEntries", []):
-            teachers, subject, room = names(e.get("position1")), names(e.get("position2")), names(e.get("position3"))
-            if e.get("type") == "EVENT" and subject == [] and teachers and teachers[0][0] in SKIP_EVENT_NAMES:
+            kind = e.get("type")
+            status = e.get("status") or "REGULAR"
+            previous = status == "CANCELLED"
+            teachers = list(position_items(e.get("position1"), previous=previous))
+            subjects = display_names(position_items(e.get("position2"), previous=previous), "longName")
+            rooms = display_names(position_items(e.get("position3"), previous=previous), "shortName")
+            if kind == "EVENT" and teachers and teachers[0].get("shortName") in SKIP_EVENT_NAMES:
                 continue
-            if e.get("type") == "EVENT" and teachers and teachers[0][0] in SKIP_EVENT_NAMES:
-                continue
-            title = (subject[0][1] if subject else (e.get("name") or "Lesson"))
+            title = subjects[0] if subjects else (e.get("name") or "Lesson")
+            notes = period_notes(e)
             events.append(dict(
                 uid_key=f"{e['ids'][0] if e.get('ids') else 'x'}-{e['duration']['start']}-{title}",
-                kind=e.get("type"), title=title,
+                kind=kind, title=title,
                 start=e["duration"]["start"], end=e["duration"]["end"],
-                teachers=sorted({t[1] for t in teachers}), room=room[0][0] if room else "",
-                status=e.get("status", "REGULAR"), notes=(e.get("notesAll") or "").strip(),
+                teachers=sorted(display_names(teachers, "longName")), room=", ".join(rooms),
+                status=status, notes=notes, note_label=note_label(notes, kind),
+                change_details=period_change_details(e, status),
                 all_day=False))
     return events
 
@@ -140,7 +206,7 @@ def add_work_days(events, start, end, t0="09:00", t1="17:00", title="Arbeit"):
     for e in events:
         if e["all_day"]:
             off.add(e["date"])
-        elif e["status"] != "CANCELLED" and e["kind"] in ("NORMAL_TEACHING_PERIOD", "ADDITIONAL_PERIOD", "EVENT"):
+        elif e["status"] != "CANCELLED" and e["kind"] in SCHOOL_PERIOD_TYPES:
             school.add(e["start"][:10])
     d = start
     while d <= end:
@@ -154,7 +220,8 @@ def add_work_days(events, start, end, t0="09:00", t1="17:00", title="Arbeit"):
 
 # ---------------------------------------------------------------------- ICS
 def esc(s):
-    return s.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n")
+    return (s.replace("\r\n", "\n").replace("\r", "\n").replace("\\", "\\\\")
+            .replace(";", "\\;").replace(",", "\\,").replace("\n", "\\n"))
 
 
 def fold(line):
@@ -174,10 +241,23 @@ def ics_dt(s):
     return dt.datetime.fromisoformat(s).strftime("%Y%m%dT%H%M%S")
 
 
+def schedule_labels(event):
+    details = event.get("change_details", {})
+    if event["status"] == "CANCELLED":
+        return ["Entfall", *details]
+    if event["kind"] == "ADDITIONAL_PERIOD" or event["status"] == "ADDITIONAL":
+        return list(details) if "Verlegt" in details else ["Zusatz", *details]
+    if details:
+        return list(details)
+    if event["status"] == "CHANGED" and event["kind"] != "EVENT":
+        return ["Änderung"]
+    return []
+
+
 def build_ics(events, now=None):
-    now = (now or dt.datetime.utcnow()).strftime("%Y%m%dT%H%M%SZ")
+    now = (now or dt.datetime.now(dt.timezone.utc)).strftime("%Y%m%dT%H%M%SZ")
     L = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//webuntis-sync//DE", "CALSCALE:GREGORIAN",
-         "METHOD:PUBLISH", "X-WR-CALNAME:Berufsschule (WebUntis)", f"X-WR-TIMEZONE:{TZ}", VTIMEZONE]
+         "METHOD:PUBLISH", "X-WR-CALNAME:Berufsschule (WebUntis)", f"X-WR-TIMEZONE:{TZ}", *VTIMEZONE.splitlines()]
     for ev in events:
         uid = hashlib.sha1(ev["uid_key"].encode()).hexdigest()[:24] + "@webuntis-sync"
         L += ["BEGIN:VEVENT", f"UID:{uid}", f"DTSTAMP:{now}"]
@@ -187,21 +267,34 @@ def build_ics(events, now=None):
             L += [f"SUMMARY:{esc(ev['title'])}", "TRANSP:TRANSPARENT"]
         else:
             L += [f"DTSTART;TZID={TZ}:{ics_dt(ev['start'])}", f"DTEND;TZID={TZ}:{ics_dt(ev['end'])}"]
-            prefix = {"CANCELLED": "ENTFALL: ", "CHANGED": "", "ADDITIONAL": "Zusatz: "}.get(ev["status"], "")
+            cancelled = ev["status"] == "CANCELLED"
+            note = ev.get("note_label") or note_label(ev["notes"], ev["kind"])
+            if cancelled:
+                note = "Notiz" if ev["notes"] else ""
+            labels = schedule_labels(ev)
+            if note:
+                labels.insert(1 if cancelled else 0, note)
+            prefix = " · ".join(labels).upper() + ": " if labels else ""
             L.append(f"SUMMARY:{esc(prefix + ev['title'])}")
-            if ev["room"]:
+            if ev["room"] and not cancelled:
                 L.append(f"LOCATION:{esc(ev['room'])}")
             desc = []
-            if ev["teachers"]:
-                desc.append("Lehrkraft: " + ", ".join(ev["teachers"]))
             if ev["notes"]:
-                desc.append(ev["notes"])
-            if ev["status"] != "REGULAR":
-                desc.append(f"Status: {ev['status']}")
+                heading = "Notiz zum ausgefallenen Termin" if cancelled else note
+                desc.append(f"{heading}: {ev['notes']}")
+            desc.extend(ev.get("change_details", {}).values())
+            if ev["teachers"]:
+                teacher_label = "Geplante Lehrkraft" if cancelled else "Lehrkraft"
+                desc.append(f"{teacher_label}: " + ", ".join(ev["teachers"]))
             if desc:
                 L.append(f"DESCRIPTION:{esc(chr(10).join(desc))}")
-            if ev["status"] == "CANCELLED":
-                L += ["STATUS:CANCELLED"]
+            if labels:
+                L.append("CATEGORIES:" + ",".join(esc(label) for label in labels))
+            if note and note != "Notiz":
+                L.append("PRIORITY:1")
+            if cancelled:
+                # The event now represents the notice, a visible reminder that the slot is free.
+                L.append("TRANSP:TRANSPARENT")
         L.append("END:VEVENT")
     L.append("END:VCALENDAR")
     return "\r\n".join(fold(l) for l in L) + "\r\n"
@@ -232,6 +325,21 @@ def build_md(events, generated):
     return "\n".join(lines) + "\n"
 
 
+def preserve_period_uids(old, new):
+    """Keep the original UID when WebUntis reuses a period ID for an edited entry."""
+    def period_id(event):
+        prefix, _, _ = event["uid_key"].partition("-")
+        return prefix if prefix.isdecimal() else None
+
+    old_counts = Counter(map(period_id, old))
+    new_counts = Counter(map(period_id, new))
+    old_keys = {period_id(e): e["uid_key"] for e in old}
+    for event in new:
+        key = period_id(event)
+        if key is not None and old_counts[key] == new_counts[key] == 1:
+            event["uid_key"] = old_keys[key]
+
+
 def diff(old, new):
     key = lambda e: e["uid_key"]
     o, n = {key(e): e for e in old}, {key(e): e for e in new}
@@ -241,14 +349,14 @@ def diff(old, new):
     for k in o.keys() - n.keys():
         out.append(f"- gone: {o[k]['title']} {o[k].get('start', o[k].get('date'))}")
     for k in n.keys() & o.keys():
-        if (o[k]["status"], o[k]["room"] if "room" in o[k] else "", o[k].get("notes")) != \
-           (n[k]["status"], n[k]["room"] if "room" in n[k] else "", n[k].get("notes")):
-            what = []
-            for fld in ("status", "room", "notes"):
-                ov, nv = o[k].get(fld, ""), n[k].get(fld, "")
-                if ov != nv:
-                    what.append(f"{fld}: {ov or '-'} -> {nv or '-'}")
-            out.append(f"~ changed: {n[k]['title']} {n[k].get('start')} ({'; '.join(what)})")
+        what = []
+        for field in ("status", "title", "kind", "start", "end", "room", "teachers", "notes", "change_details"):
+            before, after = o[k].get(field), n[k].get(field)
+            if before != after and (before or after):
+                what.append(f"{field}: {before or '-'} -> {after or '-'}")
+        if what:
+            when = n[k].get("start", n[k].get("date"))
+            out.append(f"~ changed: {n[k]['title']} {when} ({'; '.join(what)})")
     return sorted(out)
 
 
@@ -300,23 +408,37 @@ def write_outputs(out, raw, events, now=None):
     Files: events.json (current state), schedule.ics, schedule.md, CHANGES.md,
     snapshots/<UTC timestamp>.json (raw API data, one per change).
     """
-    now = now or dt.datetime.utcnow()
+    now = now or dt.datetime.now(dt.timezone.utc)
     state = f"{out}/events.json"
-    old = json.load(open(state)) if os.path.exists(state) else None
+    old = None
+    if os.path.exists(state):
+        with open(state, encoding="utf-8") as f:
+            old = json.load(f)
+    if old is not None:
+        preserve_period_uids(old, events)
     changes = diff(old, events) if old is not None else []
-    if old is not None and not changes:
-        return False, []
+    schedule_ics = f"{out}/schedule.ics"
+    ics = build_ics(events, now)
+    if old is not None and not changes and os.path.exists(schedule_ics):
+        # A renderer update should reach subscribers even when the timetable is identical.
+        with open(schedule_ics, encoding="utf-8", newline="") as f:
+            published = f.read()
+        timestamp = re.compile(r"(?m)^DTSTAMP:[^\r\n]*")
+        if timestamp.sub("", published) == timestamp.sub("", ics):
+            return False, []
     os.makedirs(f"{out}/snapshots", exist_ok=True)
     stamp = now.strftime("%Y-%m-%dT%H%M%SZ")
-    with open(f"{out}/snapshots/{stamp}.json", "w") as f:
+    with open(f"{out}/snapshots/{stamp}.json", "w", encoding="utf-8") as f:
         json.dump(raw, f, ensure_ascii=False, indent=1)
-    with open(state, "w") as f:
+    with open(state, "w", encoding="utf-8") as f:
         json.dump(events, f, ensure_ascii=False, indent=1)
-    open(f"{out}/schedule.ics", "w", newline="").write(build_ics(events, now))
-    open(f"{out}/schedule.md", "w").write(build_md(events, now.date().isoformat()))
+    with open(schedule_ics, "w", encoding="utf-8", newline="") as f:
+        f.write(ics)
+    with open(f"{out}/schedule.md", "w", encoding="utf-8") as f:
+        f.write(build_md(events, now.date().isoformat()))
     if old is not None:
-        open(f"{out}/CHANGES.md", "w").write(
-            f"# Timetable changes detected {stamp}\n\n" + "\n".join(f"- {c}" for c in changes) + "\n")
+        with open(f"{out}/CHANGES.md", "w", encoding="utf-8") as f:
+            f.write(f"# Timetable changes detected {stamp}\n\n" + "\n".join(f"- {c}" for c in changes) + "\n")
     return True, changes
 
 
