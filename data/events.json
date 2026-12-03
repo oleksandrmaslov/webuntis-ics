@@ -1751,7 +1751,7 @@
    "Schmid"
   ],
   "room": "4.3.14",
-  "status": "REGULAR",
+  "status": "CANCELLED",
   "notes": "Abgabe Refeeate onepage  nach Liste Sicherung in der Bayerncloud",
   "all_day": false
  },
@@ -1796,7 +1796,7 @@
    "Winner"
   ],
   "room": "2.0.22",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "notes": "",
   "all_day": false
  },
@@ -2028,7 +2028,7 @@
   ],
   "room": "2.0.22",
   "status": "REGULAR",
-  "notes": "",
+  "notes": "Schulaufgabe Kommunikation und Konflikte",
   "all_day": false
  },
  {
@@ -2138,11 +2138,10 @@
   "end": "2026-12-10T11:45",
   "teachers": [
    "Ludwig",
-   "Moestl",
-   "Pomper"
+   "Moestl"
   ],
   "room": "2.0.22",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "notes": "",
   "all_day": false
  },
