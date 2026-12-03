@@ -1,8 +1,8 @@
 # Automatic updates (private repo + secret gist feed)
 
-WebUntis has no webhooks and (for this school) no iCal feed, so the workflow polls hourly and only
-acts when the timetable really changed: it commits a snapshot, updates the feed, and opens a GitHub
-issue listing the differences (`data/CHANGES.md`).
+WebUntis has no webhooks and (for this school) no iCal feed, so the workflow is scheduled hourly.
+When the timetable changes, it commits a snapshot, updates the feed, and opens a GitHub issue
+listing the differences (`data/CHANGES.md`).
 
 ## One-time setup
 1. Create a **private** GitHub repo; put this folder's contents at its root
@@ -22,7 +22,7 @@ issue listing the differences (`data/CHANGES.md`).
 - Anyone with the gist URL can read the feed (teacher names, rooms, your work days). It is unlisted, not private.
 - The WebUntis login step is untested; step 5 will show whether it works. If your school uses SSO, log in in
   the browser and store the session cookie as `WEBUNTIS_COOKIE` (it expires, so this needs occasional refresh).
-- GitHub scheduled runs can be delayed by several minutes, and Apple decides how often subscribed calendars refresh.
-  Expect changes to reach your calendar within roughly an hour or two, not instantly.
+- GitHub can delay or drop scheduled runs. Check Actions for the latest successful run. Use **Run workflow**
+  to fetch a same-day change on demand, then refresh the subscription in Calendar.
 - Work days (09:00-17:00 on non-school weekdays, none on WebUntis holidays) are part of the feed. Tune with
   `--work-hours`, `--work-from`, `--no-work` in the workflow's run step.
