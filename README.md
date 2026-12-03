@@ -5,9 +5,14 @@
 3. `./remove_maker_lab.sh` (dry run), then `./remove_maker_lab.sh --delete`
 4. Open `out/schedule.ics` -> Calendar asks which calendar to add to (use a dedicated one, e.g. "Berufsschule").
 
-Re-run any time: event UIDs are stable, so re-importing updates existing events (cancelled lessons
-are marked `ENTFALL:` / STATUS:CANCELLED) instead of duplicating them. `CHANGES.md` lists what moved
-since the last snapshot — paste it into GitHub issues.
+Subscribe for ongoing updates. The feed keeps the event UID when WebUntis keeps the same period ID.
+Cancelled periods appear as `ENTFALL:` notices with the time marked free. Substitutions, subject
+changes, room changes, and moved lessons have labels in the title and details in the event.
+
+WebUntis notes appear at the top of the event description. Recognized actions such as `TEST`,
+`KLASSENARBEIT`, `SCHULAUFGABE`, and `ABGABE` appear in the title and as iCalendar categories
+with high priority. Other notes are marked `NOTIZ`. The labels come from WebUntis exam entries
+and keywords in the notes. `CHANGES.md` records timetable changes since the last snapshot.
 
 Automatic updates: commit this folder to a repo and run the script from a scheduled GitHub Action
 (credentials as repo secrets), then subscribe Calendar to the raw `schedule.ics` URL
