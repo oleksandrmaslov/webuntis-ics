@@ -43,29 +43,30 @@
 
 ## Week of 2026-10-05 (KW 41)
 
-- 2026-10-05 Mon 08:15-11:00 LF0 Technik [2.0.22] Pfeiffer, Pomper _(changed)_
+- 2026-10-05 Mon 08:15-11:00 LF0 Technik [2.0.22] Pfeiffer, Pomper _(changed)_ — LF0 Technik
 - 2026-10-05 Mon 08:15-09:45 IT-Technik 1 [2.0.22] Skrobek _(cancelled)_
 - 2026-10-05 Mon 10:15-11:00 Anwendungsentwicklung und Programmierung [2.0.22] Pomper _(cancelled)_
 - 2026-10-05 Mon 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Moestl, Pomper _(cancelled)_
-- 2026-10-05 Mon 11:45-14:00 LF0 [2.0.22] Moestl, Pomper _(changed)_
+- 2026-10-05 Mon 11:45-14:00 LF0 [2.0.22] Moestl, Pomper _(changed)_ — LF0
 - 2026-10-05 Mon 12:30-13:15 Englisch [2.0.22] Pfeiffer _(cancelled)_
 - 2026-10-05 Mon 13:15-14:00 IT-Technik 2 [2.0.22] Junker _(cancelled)_
 - 2026-10-05 Mon 14:00-15:45 Ethik [4.3.14] Schmid _(cancelled)_
 - 2026-10-06 Tue 07:30-08:15 Deutsch [2.0.22] Neugebauer _(cancelled)_
 - 2026-10-06 Tue 08:15-09:45 IT-Technik 1 [2.0.22] Seitz, Skrobek _(cancelled)_
-- 2026-10-06 Tue 09:00-09:45 Start Stadtrallye [2.0.22] Skrobek _(changed)_
-- 2026-10-06 Tue 10:15-13:15 3ZG [] Stadtrallye _(changed)_
+- 2026-10-06 Tue 09:00-09:45 Start Stadtrallye [2.0.22] Skrobek _(changed)_ — Start Stadtrallye
+- 2026-10-06 Tue 10:15-13:15 3ZG [] Stadtrallye _(changed)_ — Stadtrallye
 - 2026-10-06 Tue 10:15-12:30 IT-Systeme [2.3.22] Lange, Schilberth _(cancelled)_
-- 2026-10-06 Tue 13:15-14:00 Abschluss Stadtrallye [2.0.22] Schmid _(changed)_
+- 2026-10-06 Tue 13:15-14:00 Abschluss Stadtrallye [2.0.22] Schmid _(changed)_ — Abschluss Stadtrallye
 - 2026-10-06 Tue 13:15-14:45 Anwendungsentwicklung und Programmierung [2.0.22] Moestl, Pomper _(cancelled)_
 - 2026-10-06 Tue 15:00-15:45 Anwendungsentwicklung und Programmierung [2.0.22] Moestl _(cancelled)_
 - 2026-10-07 Wed 07:30-09:00 Deutsch [2.0.22] Neugebauer _(cancelled)_
 - 2026-10-07 Wed 08:15-09:45 LF0 Technik (VDI/VPN) [2.0.22] Seitz _(changed)_ — Bitte in der vdi eine beliebige IDE installieren. Empfehlung: Eclipse oder IntelliJ
+LF0 Technik (VDI/VPN)
 - 2026-10-07 Wed 09:00-09:45 IT-Technik 1 [2.0.22] Seitz _(cancelled)_
-- 2026-10-07 Wed 10:15-11:00 LF0 Technikstationen [2.0.22] Lange _(changed)_
+- 2026-10-07 Wed 10:15-11:00 LF0 Technikstationen [2.0.22] Lange _(changed)_ — LF0 Technikstationen
 - 2026-10-07 Wed 10:15-11:00 IT-Technik 1 [2.0.22] Seitz _(cancelled)_
 - 2026-10-07 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau _(cancelled)_
-- 2026-10-07 Wed 11:45-14:00 LF0 [2.0.22] Lange, Neugebauer _(changed)_
+- 2026-10-07 Wed 11:45-14:00 LF0 [2.0.22] Lange, Neugebauer _(changed)_ — LF0
 - 2026-10-07 Wed 13:15-14:45 IT-Systeme [2.3.22] Lange _(cancelled)_
 - 2026-10-08 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Klose
 - 2026-10-08 Thu 09:00-09:45 Sport [Halle2] Vetter
@@ -206,13 +207,15 @@
 - 2026-12-02 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau
 - 2026-12-02 Wed 13:15-14:45 IT-Systeme [2.3.22] Lange _(changed)_
 - 2026-12-03 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Klose
-- 2026-12-03 Thu 09:00-09:45 Sport [Halle2] Vetter
-- 2026-12-03 Thu 10:15-11:00 Sport [Halle2] Vetter
+- 2026-12-03 Thu 09:00-09:45 Deutsch [2.0.22] Neugebauer _(changed)_
+- 2026-12-03 Thu 09:00-09:45 Sport [Halle2] Vetter _(cancelled)_
+- 2026-12-03 Thu 10:15-11:00 Anwendungsentwicklung und Programmierung [2.0.22] Berno _(changed)_
+- 2026-12-03 Thu 10:15-11:00 Sport [Halle2] Vetter _(cancelled)_
 - 2026-12-03 Thu 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig _(changed)_
 - 2026-12-03 Thu 11:45-12:30 Ethik [4.3.14] Schmid _(cancelled)_ — Abgabe Refeeate onepage  nach Liste Sicherung in der Bayerncloud
 - 2026-12-03 Thu 12:30-14:00 IT-Systeme [2.3.22] Schilberth — Test Lernsituation 1+2
-- 2026-12-04 Fri 07:30-08:15 IT-Technik 2 [2.0.22] Müller, Winner _(changed)_
-- 2026-12-04 Fri 08:15-09:00 IT-Technik 2 [2.0.22] Junker, Müller, Winner _(changed)_
+- 2026-12-04 Fri 07:30-08:15 IT-Technik 2 [2.0.22, 2.2.26] Müller, Winner _(changed)_
+- 2026-12-04 Fri 08:15-09:00 IT-Technik 2 [2.0.22, 2.2.26] Junker, Müller, Winner _(changed)_
 - 2026-12-04 Fri 09:00-09:45 Englisch [2.0.22] Pfeiffer
 - 2026-12-04 Fri 10:15-11:00 Englisch [2.0.22] Pfeiffer
 - 2026-12-04 Fri 11:00-12:30 Politik und Gesellschaft [2.0.22] Klose
@@ -220,7 +223,7 @@
 
 ## Week of 2026-12-07 (KW 50)
 
-- 2026-12-07 Mon 08:15-09:45 IT-Technik 1 [2.0.22] Skrobek
+- 2026-12-07 Mon 08:15-09:45 IT-Technik 1 [2.0.22] Skrobek — Nachschrift 1. Test: Schäffner, Mirzai, Sollinger
 - 2026-12-07 Mon 10:15-11:00 Anwendungsentwicklung und Programmierung [2.0.22] Moestl
 - 2026-12-07 Mon 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Moestl, Pomper
 - 2026-12-07 Mon 12:30-13:15 Englisch [2.0.22] Pfeiffer

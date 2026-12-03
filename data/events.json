@@ -12,6 +12,10 @@
   "room": "2.0.21",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Lange, Seitz, Pfeiffer → Lange, Pfeiffer"
+  },
   "all_day": false
  },
  {
@@ -27,6 +31,10 @@
   "room": "2.0.21",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Lange, Seitz, Pfeiffer → Lange, Pfeiffer"
+  },
   "all_day": false
  },
  {
@@ -41,7 +49,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "LF0 Technik",
+  "note_label": "Notiz",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -56,6 +68,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -70,6 +84,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -85,6 +101,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -99,7 +117,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "LF0",
+  "note_label": "Notiz",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -114,6 +136,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -128,6 +152,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -142,6 +168,8 @@
   "room": "4.3.14",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -156,6 +184,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -171,6 +201,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -184,7 +216,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "Start Stadtrallye",
+  "note_label": "Notiz",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -198,7 +234,9 @@
   ],
   "room": "",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "Stadtrallye",
+  "note_label": "Notiz",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -214,6 +252,8 @@
   "room": "2.3.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -227,7 +267,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "Abschluss Stadtrallye",
+  "note_label": "Notiz",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -243,6 +287,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -257,6 +303,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -271,6 +319,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -284,7 +334,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "Bitte in der vdi eine beliebige IDE installieren. Empfehlung: Eclipse oder IntelliJ",
+  "notes": "Bitte in der vdi eine beliebige IDE installieren. Empfehlung: Eclipse oder IntelliJ\nLF0 Technik (VDI/VPN)",
+  "note_label": "Vorbereitung",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -299,6 +353,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -312,7 +368,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "LF0 Technikstationen",
+  "note_label": "Notiz",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -327,6 +387,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -341,6 +403,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -355,7 +419,11 @@
   ],
   "room": "2.0.22",
   "status": "CHANGED",
-  "notes": "",
+  "notes": "LF0",
+  "note_label": "Notiz",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: — → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -370,6 +438,8 @@
   "room": "2.3.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -384,6 +454,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -398,6 +470,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -412,6 +486,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -427,6 +503,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -441,6 +519,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -455,6 +535,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -469,6 +551,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -483,6 +567,8 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -497,6 +583,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -511,6 +599,10 @@
   "room": "2.0.22",
   "status": "ADDITIONAL",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Verlegt": "Verlegt von 09.10.2026 um 12:30"
+  },
   "all_day": false
  },
  {
@@ -525,6 +617,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -539,6 +633,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -553,6 +649,10 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Verlegt": "Verlegt auf 09.10.2026 um 10:15"
+  },
   "all_day": false
  },
  {
@@ -567,6 +667,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -581,6 +683,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -595,6 +699,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Pomper, Moestl → Moestl"
+  },
   "all_day": false
  },
  {
@@ -609,6 +717,8 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -623,6 +733,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -637,6 +749,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -651,6 +765,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -665,6 +781,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -680,6 +798,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -694,6 +814,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Skrobek, Seitz → Seitz"
+  },
   "all_day": false
  },
  {
@@ -709,6 +833,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -724,6 +850,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -738,6 +866,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -752,6 +882,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -766,6 +898,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -780,6 +914,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -794,6 +930,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -808,6 +946,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -822,6 +962,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -836,6 +978,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -850,6 +994,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -865,6 +1011,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -879,6 +1027,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -893,6 +1043,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -907,6 +1059,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -921,6 +1075,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Pfeiffer → Vetter"
+  },
   "all_day": false
  },
  {
@@ -935,6 +1093,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Pfeiffer → Stoll"
+  },
   "all_day": false
  },
  {
@@ -949,6 +1111,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -963,6 +1127,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "1. Test: Einteilung von Unternehmen, Marktformen",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1025,6 +1191,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1039,6 +1207,8 @@
   "room": "2.0.22",
   "status": "ADDITIONAL",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1053,6 +1223,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1067,6 +1239,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper → Pomper"
+  },
   "all_day": false
  },
  {
@@ -1081,6 +1257,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1095,6 +1273,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1109,6 +1289,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1123,6 +1305,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1138,6 +1322,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1153,6 +1339,10 @@
   "room": "2.3.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Lange, Ludwig, Schilberth → Schilberth, Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1169,6 +1359,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1184,6 +1376,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper, Ludwig → Pomper, Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1199,6 +1395,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1213,6 +1411,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "1. Test: KI-Tools und Co",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1227,6 +1427,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1241,6 +1443,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1255,6 +1459,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Nachschreiber BGP Test",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1270,6 +1476,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1284,6 +1492,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1298,6 +1508,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1312,6 +1524,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1327,6 +1541,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "1. Test: Skript Einstieg S. 1-9 (ohne Expertenaufgaben)",
+  "note_label": "Test",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper, Ludwig → Pomper, Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1341,6 +1559,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1355,6 +1575,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1371,6 +1593,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1385,6 +1609,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1399,6 +1625,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1413,6 +1641,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "1. Schulaufgabe PuG",
+  "note_label": "Schulaufgabe",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1427,6 +1657,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1441,6 +1673,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Distanztag Anmeldung: Nachname, Vorname (ohne Komma)",
+  "note_label": "Notiz",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1455,6 +1689,8 @@
   "room": "2.0.22",
   "status": "ADDITIONAL",
   "notes": "Distanztag Anmeldung: Nachname, Vorname (ohne Komma)",
+  "note_label": "Notiz",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1469,6 +1705,8 @@
   "room": "2.0.22",
   "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1483,6 +1721,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "Distanztag Anmeldung: Nachname, Vorname (ohne Komma)",
+  "note_label": "Notiz",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper → Pomper"
+  },
   "all_day": false
  },
  {
@@ -1497,6 +1739,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Distanztag Anmeldung: Nachname, Vorname (ohne Komma)",
+  "note_label": "Notiz",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1511,6 +1755,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Distanztag Anmeldung: Nachname, Vorname (ohne Komma)",
+  "note_label": "Notiz",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1525,6 +1771,11 @@
   "room": "4.0.24",
   "status": "CHANGED",
   "notes": "https://viko.bycs.de/v/0688-0502-5739?code=7o66-YT2j",
+  "note_label": "Notiz",
+  "change_details": {
+   "Vertretung": "Vertretung: Schmid → Vetter",
+   "Raumwechsel": "Raumwechsel: 4.3.14 → 4.0.24"
+  },
   "all_day": false
  },
  {
@@ -1539,6 +1790,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1554,6 +1807,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Test: zu Inhalten aus Mebis Hardwarekurs",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1569,6 +1824,10 @@
   "room": "2.3.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Lange, Ludwig, Schilberth → Schilberth, Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1584,6 +1843,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper, Ludwig → Pomper, Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1598,6 +1861,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper, Ludwig → Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1613,6 +1880,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1627,6 +1896,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1641,6 +1912,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1655,6 +1928,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1669,6 +1944,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1683,6 +1960,10 @@
   "room": "2.3.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Lange, Ludwig → Lange"
+  },
   "all_day": false
  },
  {
@@ -1697,6 +1978,26 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
+  "all_day": false
+ },
+ {
+  "uid_key": "990944-2026-12-03T09:00-Deutsch",
+  "kind": "ADDITIONAL_PERIOD",
+  "title": "Deutsch",
+  "start": "2026-12-03T09:00",
+  "end": "2026-12-03T09:45",
+  "teachers": [
+   "Neugebauer"
+  ],
+  "room": "2.0.22",
+  "status": "CHANGED",
+  "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: Halle2 → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -1709,8 +2010,28 @@
    "Vetter"
   ],
   "room": "Halle2",
-  "status": "REGULAR",
+  "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
+  "all_day": false
+ },
+ {
+  "uid_key": "990945-2026-12-03T10:15-Anwendungsentwicklung und Programmierung",
+  "kind": "ADDITIONAL_PERIOD",
+  "title": "Anwendungsentwicklung und Programmierung",
+  "start": "2026-12-03T10:15",
+  "end": "2026-12-03T11:00",
+  "teachers": [
+   "Berno"
+  ],
+  "room": "2.0.22",
+  "status": "CHANGED",
+  "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: Halle2 → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -1723,8 +2044,10 @@
    "Vetter"
   ],
   "room": "Halle2",
-  "status": "REGULAR",
+  "status": "CANCELLED",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1739,6 +2062,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Moestl, Pomper, Ludwig → Ludwig"
+  },
   "all_day": false
  },
  {
@@ -1753,6 +2080,8 @@
   "room": "4.3.14",
   "status": "CANCELLED",
   "notes": "Abgabe Refeeate onepage  nach Liste Sicherung in der Bayerncloud",
+  "note_label": "Abgabe",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1767,6 +2096,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "Test Lernsituation 1+2",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1779,9 +2110,14 @@
    "Müller",
    "Winner"
   ],
-  "room": "2.0.22",
+  "room": "2.0.22, 2.2.26",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Junker, Müller, Winner → Müller, Winner",
+   "Raumwechsel": "Raumwechsel: 2.0.22 → 2.0.22, 2.2.26"
+  },
   "all_day": false
  },
  {
@@ -1795,9 +2131,13 @@
    "Müller",
    "Winner"
   ],
-  "room": "2.0.22",
+  "room": "2.0.22, 2.2.26",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: 2.0.22 → 2.0.22, 2.2.26"
+  },
   "all_day": false
  },
  {
@@ -1812,6 +2152,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1826,6 +2168,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1840,6 +2184,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1854,6 +2200,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1867,7 +2215,9 @@
   ],
   "room": "2.0.22",
   "status": "REGULAR",
-  "notes": "",
+  "notes": "Nachschrift 1. Test: Schäffner, Mirzai, Sollinger",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1882,6 +2232,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1897,6 +2249,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1911,6 +2265,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1925,6 +2281,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1939,6 +2297,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "Abgabe der Referate nach Vorgaben und Sicherung in der Bayerncloud",
+  "note_label": "Abgabe",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1953,6 +2313,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1968,6 +2330,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -1984,6 +2348,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2000,6 +2366,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2015,6 +2383,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2029,6 +2399,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Schulaufgabe Kommunikation und Konflikte",
+  "note_label": "Schulaufgabe",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2043,6 +2415,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2057,6 +2431,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2071,6 +2447,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Test: Kooperations- und Konzentrationsformen, Wirtschaftskreislauf, Güterarten",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2086,6 +2464,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2100,6 +2480,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2114,6 +2496,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2128,6 +2512,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2143,6 +2529,10 @@
   "room": "2.0.22",
   "status": "CHANGED",
   "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Vertretung": "Vertretung: Pomper, Moestl, Ludwig → Moestl, Ludwig"
+  },
   "all_day": false
  },
  {
@@ -2157,6 +2547,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2171,6 +2563,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2187,6 +2581,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2201,6 +2597,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2215,6 +2613,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2229,6 +2629,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "Test: \n\nInhalt: Skript 2 - Arbeitsvertrag und Kündigung",
+  "note_label": "Test",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2243,6 +2645,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2353,6 +2757,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2367,6 +2773,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2382,6 +2790,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2396,6 +2806,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2410,6 +2822,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2424,6 +2838,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2438,6 +2854,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2453,6 +2871,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2469,6 +2889,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2485,6 +2907,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2500,6 +2924,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2514,6 +2940,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2528,6 +2956,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2542,6 +2972,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2556,6 +2988,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2571,6 +3005,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2585,6 +3021,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2599,6 +3037,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2613,6 +3053,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2629,6 +3071,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2643,6 +3087,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2657,6 +3103,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2673,6 +3121,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2687,6 +3137,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2701,6 +3153,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2715,6 +3169,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2729,6 +3185,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2743,6 +3201,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2757,6 +3217,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2772,6 +3234,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2786,6 +3250,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2800,6 +3266,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2814,6 +3282,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2828,6 +3298,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2843,6 +3315,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2859,6 +3333,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2875,6 +3351,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2890,6 +3368,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2904,6 +3384,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2918,6 +3400,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2932,6 +3416,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2946,6 +3432,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2961,6 +3449,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2975,6 +3465,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -2989,6 +3481,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3003,6 +3497,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3019,6 +3515,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3033,6 +3531,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3047,6 +3547,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3063,6 +3565,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3077,6 +3581,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3091,6 +3597,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3105,6 +3613,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3119,6 +3629,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3173,6 +3685,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3187,6 +3701,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3202,6 +3718,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3216,6 +3734,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3230,6 +3750,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3244,6 +3766,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3258,6 +3782,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3273,6 +3799,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3289,6 +3817,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3305,6 +3835,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3320,6 +3852,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3334,6 +3868,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3348,6 +3884,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3362,6 +3900,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3376,6 +3916,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3391,6 +3933,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3405,6 +3949,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3419,6 +3965,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3433,6 +3981,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3449,6 +3999,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3463,6 +4015,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3477,6 +4031,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3493,6 +4049,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3507,6 +4065,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3521,6 +4081,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3535,6 +4097,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3549,6 +4113,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3643,6 +4209,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3657,6 +4225,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3672,6 +4242,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3686,6 +4258,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3700,6 +4274,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3714,6 +4290,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3728,6 +4306,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3743,6 +4323,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3759,6 +4341,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3775,6 +4359,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3790,6 +4376,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3804,6 +4392,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3818,6 +4408,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3832,6 +4424,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3846,6 +4440,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3861,6 +4457,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3883,6 +4481,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3897,6 +4497,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3912,6 +4514,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3926,6 +4530,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3940,6 +4546,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3954,6 +4562,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3968,6 +4578,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3983,6 +4595,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -3999,6 +4613,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4015,6 +4631,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4030,6 +4648,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4044,6 +4664,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4058,6 +4680,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4072,6 +4696,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4086,6 +4712,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4101,6 +4729,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4115,6 +4745,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4129,6 +4761,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4143,6 +4777,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4159,6 +4795,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4173,6 +4811,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4187,6 +4827,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4203,6 +4845,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4217,6 +4861,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4231,6 +4877,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4245,6 +4893,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4259,6 +4909,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4353,6 +5005,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4367,6 +5021,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4381,6 +5037,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4395,6 +5053,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4410,6 +5070,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4424,6 +5086,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4438,6 +5102,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4452,6 +5118,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4468,6 +5136,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4482,6 +5152,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4496,6 +5168,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4512,6 +5186,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4526,6 +5202,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4540,6 +5218,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4554,6 +5234,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4568,6 +5250,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4582,6 +5266,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4596,6 +5282,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4611,6 +5299,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4625,6 +5315,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4639,6 +5331,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4653,6 +5347,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4667,6 +5363,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4682,6 +5380,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4698,6 +5398,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4714,6 +5416,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4729,6 +5433,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4743,6 +5449,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4757,6 +5465,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4771,6 +5481,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4785,6 +5497,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4800,6 +5514,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4814,6 +5530,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4828,6 +5546,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4842,6 +5562,8 @@
   "room": "Halle2",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4858,6 +5580,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4872,6 +5596,8 @@
   "room": "4.3.14",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4886,6 +5612,8 @@
   "room": "2.3.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4902,6 +5630,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4916,6 +5646,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4930,6 +5662,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4944,6 +5678,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
@@ -4958,6 +5694,8 @@
   "room": "2.0.22",
   "status": "REGULAR",
   "notes": "",
+  "note_label": "",
+  "change_details": {},
   "all_day": false
  },
  {
