@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-12-07)
+# Stundenplan (generated 2026-12-08)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -232,8 +232,8 @@ LF0 Technik (VDI/VPN)
 - 2026-12-08 Tue 07:30-08:15 Deutsch [2.0.22] Neugebauer
 - 2026-12-08 Tue 08:15-09:45 IT-Technik 1 [2.0.22] Seitz, Skrobek
 - 2026-12-08 Tue 10:15-12:30 IT-Systeme [2.3.22] Lange, Ludwig, Schilberth
-- 2026-12-08 Tue 13:15-14:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Moestl, Pomper
-- 2026-12-08 Tue 15:00-15:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Pomper
+- 2026-12-08 Tue 13:15-14:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Moestl _(changed)_
+- 2026-12-08 Tue 15:00-15:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig _(changed)_
 - 2026-12-09 Wed 07:30-09:00 Deutsch [2.0.22] Neugebauer — Schulaufgabe Kommunikation und Konflikte
 - 2026-12-09 Wed 09:00-09:45 IT-Technik 1 [2.0.22] Seitz
 - 2026-12-09 Wed 10:15-11:00 IT-Technik 1 [2.0.22] Seitz
