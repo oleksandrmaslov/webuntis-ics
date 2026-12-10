@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-12-09)
+# Stundenplan (generated 2026-12-10)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -240,8 +240,10 @@ LF0 Technik (VDI/VPN)
 - 2026-12-09 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau — Test: Kooperations- und Konzentrationsformen, Wirtschaftskreislauf, Güterarten
 - 2026-12-09 Wed 13:15-14:45 IT-Systeme [2.3.22] Ludwig _(changed)_
 - 2026-12-10 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Klose
-- 2026-12-10 Thu 09:00-09:45 Sport [Halle2] Vetter
-- 2026-12-10 Thu 10:15-11:00 Sport [Halle2] Vetter
+- 2026-12-10 Thu 09:00-09:45 IT-Technik 2 [2.0.22] Junker _(changed)_
+- 2026-12-10 Thu 09:00-09:45 Sport [Halle2] Vetter _(cancelled)_
+- 2026-12-10 Thu 10:15-11:00 IT-Technik 2 [2.0.22] Junker _(changed)_
+- 2026-12-10 Thu 10:15-11:00 Sport [Halle2] Vetter _(cancelled)_
 - 2026-12-10 Thu 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Moestl _(changed)_
 - 2026-12-10 Thu 11:45-12:30 Ethik [4.3.14] Schmid
 - 2026-12-10 Thu 12:30-14:00 IT-Systeme [2.3.22] Schilberth

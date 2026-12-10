@@ -2489,6 +2489,24 @@
   "all_day": false
  },
  {
+  "uid_key": "990995-2026-12-10T09:00-IT-Technik 2",
+  "kind": "ADDITIONAL_PERIOD",
+  "title": "IT-Technik 2",
+  "start": "2026-12-10T09:00",
+  "end": "2026-12-10T09:45",
+  "teachers": [
+   "Junker"
+  ],
+  "room": "2.0.22",
+  "status": "CHANGED",
+  "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: Halle2 → 2.0.22"
+  },
+  "all_day": false
+ },
+ {
   "uid_key": "977187-2026-12-10T09:00-Sport",
   "kind": "NORMAL_TEACHING_PERIOD",
   "title": "Sport",
@@ -2498,10 +2516,28 @@
    "Vetter"
   ],
   "room": "Halle2",
-  "status": "REGULAR",
+  "status": "CANCELLED",
   "notes": "",
   "note_label": "",
   "change_details": {},
+  "all_day": false
+ },
+ {
+  "uid_key": "990998-2026-12-10T10:15-IT-Technik 2",
+  "kind": "ADDITIONAL_PERIOD",
+  "title": "IT-Technik 2",
+  "start": "2026-12-10T10:15",
+  "end": "2026-12-10T11:00",
+  "teachers": [
+   "Junker"
+  ],
+  "room": "2.0.22",
+  "status": "CHANGED",
+  "notes": "",
+  "note_label": "",
+  "change_details": {
+   "Raumwechsel": "Raumwechsel: Halle2 → 2.0.22"
+  },
   "all_day": false
  },
  {
@@ -2514,7 +2550,7 @@
    "Vetter"
   ],
   "room": "Halle2",
-  "status": "REGULAR",
+  "status": "CANCELLED",
   "notes": "",
   "note_label": "",
   "change_details": {},

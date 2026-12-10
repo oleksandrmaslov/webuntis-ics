@@ -1,4 +1,6 @@
-# Timetable changes detected 2026-12-09T175532Z
+# Timetable changes detected 2026-12-10T073749Z
 
-- - gone: IT-Systeme 2026-12-09T14:00
-- ~ changed: IT-Systeme 2026-12-09T13:15 (end: 2026-12-09T14:00 -> 2026-12-09T14:45)
+- + new: IT-Technik 2 2026-12-10T09:00
+- + new: IT-Technik 2 2026-12-10T10:15
+- ~ changed: Sport 2026-12-10T09:00 (status: REGULAR -> CANCELLED)
+- ~ changed: Sport 2026-12-10T10:15 (status: REGULAR -> CANCELLED)
