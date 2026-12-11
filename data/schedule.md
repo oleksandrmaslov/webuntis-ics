@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-12-10)
+# Stundenplan (generated 2026-12-11)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -248,7 +248,7 @@ LF0 Technik (VDI/VPN)
 - 2026-12-10 Thu 11:45-12:30 Ethik [4.3.14] Schmid
 - 2026-12-10 Thu 12:30-14:00 IT-Systeme [2.3.22] Schilberth
 - 2026-12-11 Fri 07:30-09:00 IT-Technik 2 [2.0.22] Junker, Winner _(changed)_ — Test: Datensicherheit Datenschuzu ISMS (1,3,6,7)
-- 2026-12-11 Fri 09:00-09:45 Englisch [2.0.22] Pfeiffer
+- 2026-12-11 Fri 09:00-09:45 Englisch [2.0.22] Pfeiffer — Oral Exam (2)
 - 2026-12-11 Fri 10:15-11:00 Englisch [2.0.22] Pfeiffer
 - 2026-12-11 Fri 11:00-12:30 Politik und Gesellschaft [2.0.22] Klose — Test: 
 
