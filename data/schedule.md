@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-12-11)
+# Stundenplan (generated 2026-12-14)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -321,7 +321,7 @@ Inhalt: Skript 2 - Arbeitsvertrag und Kündigung
 - 2027-01-27 Wed 10:15-11:00 IT-Technik 1 [2.0.22] Seitz
 - 2027-01-27 Wed 11:00-12:30 Betriebs- und Gesamtwirtschaftliche Prozesse [2.0.22] Lau
 - 2027-01-27 Wed 13:15-14:45 IT-Systeme [2.3.22] Lange, Ludwig
-- 2027-01-28 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Klose
+- 2027-01-28 Thu 08:15-09:00 Politik und Gesellschaft [2.0.22] Heider _(changed)_
 - 2027-01-28 Thu 09:00-09:45 Sport [Halle2] Vetter
 - 2027-01-28 Thu 10:15-11:00 Sport [Halle2] Vetter
 - 2027-01-28 Thu 11:00-11:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Moestl, Pomper

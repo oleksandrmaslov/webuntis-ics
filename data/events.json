@@ -3057,13 +3057,15 @@
   "start": "2027-01-28T08:15",
   "end": "2027-01-28T09:00",
   "teachers": [
-   "Klose"
+   "Heider"
   ],
   "room": "2.0.22",
-  "status": "REGULAR",
+  "status": "CHANGED",
   "notes": "",
   "note_label": "",
-  "change_details": {},
+  "change_details": {
+   "Vertretung": "Vertretung: Klose → Heider"
+  },
   "all_day": false
  },
  {

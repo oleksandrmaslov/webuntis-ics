@@ -1,3 +1,3 @@
-# Timetable changes detected 2026-12-11T205001Z
+# Timetable changes detected 2026-12-14T205027Z
 
-- ~ changed: Englisch 2026-12-11T09:00 (notes: - -> Oral Exam (2))
+- ~ changed: Politik und Gesellschaft 2027-01-28T08:15 (status: REGULAR -> CHANGED; teachers: ['Klose'] -> ['Heider']; change_details: - -> {'Vertretung': 'Vertretung: Klose → Heider'})
