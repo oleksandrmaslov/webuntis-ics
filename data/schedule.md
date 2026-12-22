@@ -1,4 +1,4 @@
-# Stundenplan (generated 2026-12-14)
+# Stundenplan (generated 2026-12-22)
 
 
 ## Week of 2026-08-31 (KW 36)
@@ -311,7 +311,7 @@ Inhalt: Skript 2 - Arbeitsvertrag und Kündigung
 - 2027-01-25 Mon 12:30-13:15 Englisch [2.0.22] Pfeiffer
 - 2027-01-25 Mon 13:15-14:00 IT-Technik 2 [2.0.22] Junker
 - 2027-01-25 Mon 14:00-15:45 Ethik [4.3.14] Schmid
-- 2027-01-26 Tue 07:30-08:15 Deutsch [2.0.22] Neugebauer
+- 2027-01-26 Tue 07:30-08:15 Deutsch [2.0.22] Neugebauer — Nachschreiben SA
 - 2027-01-26 Tue 08:15-09:45 IT-Technik 1 [2.0.22] Seitz, Skrobek
 - 2027-01-26 Tue 10:15-12:30 IT-Systeme [2.3.22] Lange, Ludwig, Schilberth
 - 2027-01-26 Tue 13:15-14:45 Anwendungsentwicklung und Programmierung [2.0.22] Ludwig, Moestl, Pomper

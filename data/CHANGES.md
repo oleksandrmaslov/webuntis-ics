@@ -1,3 +1,3 @@
-# Timetable changes detected 2026-12-14T205027Z
+# Timetable changes detected 2026-12-22T191809Z
 
-- ~ changed: Politik und Gesellschaft 2027-01-28T08:15 (status: REGULAR -> CHANGED; teachers: ['Klose'] -> ['Heider']; change_details: - -> {'Vertretung': 'Vertretung: Klose → Heider'})
+- ~ changed: Deutsch 2027-01-26T07:30 (notes: - -> Nachschreiben SA)
